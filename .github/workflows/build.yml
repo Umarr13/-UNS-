@@ -14,7 +14,8 @@ jobs:
         with:
           gradle-version: 8.11.1
       - run: gradle assembleDebug
+      - run: mv app/build/outputs/apk/debug/app-debug.apk "Uns-اُنس.apk"
       - uses: actions/upload-artifact@v4
         with:
-          name: uns-test-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          name: Uns
+          path: "Uns-اُنس.apk"
